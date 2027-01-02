@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   validate:
-    uses: stuttter/.github/.github/workflows/wordpress-plugin-ci.yml@dbee702eb453414ed232bd986ad7828aee7ab019
+    uses: stuttter/.github/.github/workflows/wordpress-plugin-ci.yml@bb1945eb73e0138d441d8d100801e0c14feb69bf
     with:
       php-versions: '["7.4","8.0","8.2","8.4"]'
       quality-php-version: '8.4'
